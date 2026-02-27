@@ -20,7 +20,6 @@
             background: #f8fafc;
         }
 
-        /* Hero */
         .hero {
             padding: 100px 0;
             background: linear-gradient(135deg, #0d6efd, #6f42c1);
@@ -31,7 +30,6 @@
             font-size: 3rem;
         }
 
-        /* Gradient Button */
         .btn-gradient {
             background: linear-gradient(135deg, #0d6efd, #6f42c1);
             color: white;
@@ -43,12 +41,10 @@
             color: white;
         }
 
-        /* Section */
         .section {
             padding: 80px 0;
         }
 
-        /* Cards */
         .card {
             border: none;
             border-radius: 16px;
@@ -73,14 +69,12 @@
             color: #6f42c1 !important;
         }
 
-        /* Gradient text */
         .gradient-text {
             background: linear-gradient(135deg, #0d6efd, #6f42c1);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
 
-        /* CTA */
         .cta {
             background: linear-gradient(135deg, #0d6efd, #6f42c1);
             color: white;
@@ -88,10 +82,12 @@
             padding: 60px;
         }
 
-        /* Form */
-        .form-control {
-            border-radius: 10px;
-            padding: 12px;
+        .contact-box {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
         }
 
         footer {
@@ -99,7 +95,6 @@
             color: #9ca3af;
             padding: 30px 0;
         }
-
     </style>
 </head>
 <body>
@@ -198,19 +193,14 @@
 
         <div class="row justify-content-center">
             <div class="col-md-6">
-
-                <form>
-                    <input type="text" class="form-control mb-3" placeholder="Your Name" required>
-                    <input type="email" class="form-control mb-3" placeholder="Your Email" required>
-                    <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
-                    <button class="btn btn-gradient w-100">Send Message</button>
-                </form>
-
-                <div class="text-center mt-4">
-                    <p>Or email us</p>
-                    <strong>contact@alayn.ai</strong>
+                <div class="contact-box">
+                    <i class="bi bi-envelope fs-1 text-primary mb-3"></i>
+                    <h5>Email Us</h5>
+                    <p class="mt-2">Reach out to discuss your AI needs</p>
+                    <a href="mailto:contact@alayn.ai" class="btn btn-gradient mt-3">
+                        contact@alayn.ai
+                    </a>
                 </div>
-
             </div>
         </div>
     </div>
